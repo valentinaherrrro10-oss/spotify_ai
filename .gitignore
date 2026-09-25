@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Datos: el dataset completo de Kaggle pesa ~3.5 GB, no se versiona.
+data/*
+!data/sample_charts.csv
+*.db
+*.sqlite
+logs/
