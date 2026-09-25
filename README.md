@@ -7,6 +7,9 @@ de tendencias y generación de insights con IA.
 > Proyecto de aprendizaje orientado a roles de **Python Automation Developer**,
 > **Integration Developer** y **Junior Backend Python Developer**.
 
+> **¿Estás empezando?** Mira primero [`version_basica/`](version_basica/): es el
+> mismo pipeline en un solo archivo, usando solo funciones y diccionarios.
+
 ## Estado actual: Etapa 1 — Ingesta confiable
 
 ```
